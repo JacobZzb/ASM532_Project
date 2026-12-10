@@ -15,7 +15,7 @@
 
 ## 1. Problem Statement
 
-### 1.1 Project Background and Problemsketch-dashboard.png、sketch-page-navigation.png、sketch-testing-workflow.png
+### 1.1 Project Background
 
 <img src="images/seedtrace-logo.png" alt="SeedTrace logo" width="320">
 
